@@ -1,0 +1,36 @@
+{
+  "name": "mobile-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node preview.mjs",
+    "test": "node test.mjs",
+    "build": "node build.mjs",
+    "sync": "npm run build && cap sync android"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@capacitor-community/speech-recognition": "^8.0.0",
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/cli": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/haptics": "^8.0.2",
+    "@capacitor/keyboard": "^8.0.6",
+    "@capacitor/local-notifications": "^8.3.1",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/share": "^8.0.3",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@capgo/capacitor-social-login": "^8.7.13",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.93.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3"
+  }
+}

@@ -1,0 +1,530 @@
+.planningLinks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.planningLinks .summaryWeek {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 9px;
+  position: relative;
+  padding: 14px;
+  overflow-wrap: anywhere;
+}
+.planningLinks .summaryWeek > svg {
+  position: absolute;
+  top: 19px;
+  right: 12px;
+  width: 17px;
+}
+.planningLinks .summaryWeek .badge {
+  height: 32px;
+  width: 32px;
+  border-radius: 11px;
+}
+.planningLinks .roadLink .badge {
+  background: #daf4ef;
+  color: #0e7567;
+}
+.planningLinks small {
+  line-height: 1.35;
+}
+.taskTabs button[aria-pressed] {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+  padding: 9px 4px;
+  font-size: 13px;
+}
+.taskTabs button[data-act="review"] {
+  min-width: 35px;
+  width: 35px;
+  padding: 4px;
+}
+.planPicker,
+.roadActions,
+.stageTools,
+.routeBase,
+.stepProgress,
+.stageStep,
+.stateText {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.planPicker {
+  margin: 4px 0 13px;
+}
+.planPicker select {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-size: 19px;
+  border: none;
+  background: var(--bg);
+  padding: 7px 4px;
+  max-width: calc(100% - 55px);
+  margin: 0;
+}
+.planPicker button {
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.routeHero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 95% 5%, #2c8788, transparent 70%),
+    linear-gradient(125deg, #172844, #155569);
+  border-radius: 24px;
+  padding: 20px 20px 8px;
+  box-shadow: 0 10px 22px -15px #112c46;
+}
+.routeHero .peaks {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: 93%;
+  stroke-width: 0;
+  z-index: -1;
+}
+.routeHero .peaks .trackLine {
+  stroke-width: 2.5;
+}
+.routeHero b {
+  display: block;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+.routeHero small {
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  font-weight: 700;
+  color: #acede6;
+  margin-bottom: 7px;
+}
+.routeHero p {
+  color: #f0fffc;
+  margin: 5px 0 15px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.routeBase {
+  justify-content: flex-start;
+  border-top: 1px solid #ffffff30;
+  font-size: 12px;
+  gap: 7px;
+}
+.routeBase button {
+  font-size: 12px;
+  color: white;
+  padding-inline: 0;
+  margin-left: auto;
+}
+.routeBase svg {
+  width: 15px;
+  height: 15px;
+}
+.emptyRoute {
+  min-height: 220px;
+}
+.emptyRoute p {
+  width: 60%;
+  font-size: 14px;
+}
+.emptyRoute h2 {
+  font-size: 24px;
+  max-width: 65%;
+}
+.routeExample,
+.stageBox {
+  border-radius: 20px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: 0 5px 14px #1c2d5005;
+}
+.routeExample {
+  padding: 20px;
+}
+.routeExample pre {
+  font:
+    14px/1.7 ui-monospace,
+    monospace;
+  background: var(--bg);
+  padding: 14px;
+  border-radius: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.roadActions {
+  margin: 16px 0 20px;
+}
+.roadActions button {
+  flex: 1;
+  font-size: 14px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  min-height: 46px;
+}
+.roadActions button.actionSolid {
+  color: white;
+  background: #5546cc;
+  border-color: transparent;
+}
+.roadActions svg {
+  width: 18px;
+}
+.timeline {
+  position: relative;
+}
+.stage {
+  position: relative;
+  padding: 0 0 16px 43px;
+  --accent: var(--purple);
+}
+.stage:last-child {
+  padding-bottom: 0;
+}
+.stage:not(:last-child):before {
+  content: "";
+  position: absolute;
+  width: 3px;
+  background: var(--line);
+  top: 34px;
+  bottom: -24px;
+  left: 15px;
+  transform-origin: top;
+}
+.stage.finished:before {
+  background: #38b999;
+}
+.stage .knot {
+  position: absolute;
+  left: 0;
+  top: 18px;
+  width: 33px;
+  height: 33px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+.stage.finished .knot {
+  background: #148366;
+  color: white;
+  border: none;
+}
+.stage .knot svg {
+  width: 17px;
+  stroke-width: 3;
+}
+.stage.focus .knot,
+.stage.behind .knot {
+  color: white;
+  background: #5b4ad3;
+  border: none;
+  box-shadow: 0 0 0 5px #6954ea19;
+}
+.stage.behind .knot {
+  background: #b73d32;
+  box-shadow: 0 0 0 5px #d0514415;
+}
+.stage.finished {
+  --accent: #138266;
+}
+.dark .stage.finished {
+  --accent: #6de1c0;
+}
+.stage.behind {
+  --accent: #b73732;
+}
+.dark .stage.behind {
+  --accent: #ffaaa3;
+}
+.focus .stageBox {
+  border-color: #a399ed;
+  box-shadow: 0 7px 20px #3926840b;
+}
+.behind .stageBox {
+  border-color: #eab2ac;
+}
+.stageTop {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  position: relative;
+  width: 100%;
+  text-align: left;
+  padding: 15px 17px;
+}
+.stageTop strong {
+  font-size: 18px;
+  letter-spacing: -0.025em;
+  max-width: 90%;
+  overflow-wrap: anywhere;
+  line-height: 1.28;
+}
+.stageTop > svg {
+  position: absolute;
+  right: 12px;
+  top: 37px;
+  color: var(--muted);
+  width: 17px;
+  transition: transform 0.2s;
+}
+.expanded .stageTop > svg {
+  transform: rotate(90deg);
+}
+.stateText {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 650;
+  width: 100%;
+  justify-content: space-between;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.focus .stateText,
+.behind .stateText,
+.finished .stateText {
+  color: var(--accent);
+}
+.stepProgress {
+  width: 100%;
+  font-size: 12px;
+  color: var(--accent);
+  margin-top: 4px;
+}
+.stepProgress > span {
+  background: var(--line);
+  height: 6px;
+  flex: 1;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.stepProgress i {
+  display: block;
+  background: var(--accent);
+  height: 100%;
+  border-radius: 6px;
+  transform-origin: left;
+}
+.stageInner {
+  padding: 0 16px 14px;
+}
+.stepCount {
+  font-weight: 600;
+  padding: 9px 0 4px;
+  border-top: 1px solid var(--line);
+}
+.stageStep {
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+  font-size: 14px;
+  font-weight: 450;
+  min-height: 44px;
+  line-height: 1.45;
+  padding: 7px 0;
+}
+.stageStep span {
+  overflow-wrap: anywhere;
+}
+.stageStep i {
+  display: grid;
+  place-items: center;
+  border: 1.5px solid #acb1c6;
+  border-radius: 7px;
+  color: transparent;
+  width: 21px;
+  height: 21px;
+  flex: none;
+}
+.stageStep svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 3;
+}
+.stageStep[aria-pressed="true"] i {
+  background: #148366;
+  color: white;
+  border-color: transparent;
+}
+.stageStep[aria-pressed="true"] span {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+.stageTools {
+  gap: 8px;
+  margin-top: 6px;
+}
+.stageTools button {
+  background: var(--bg);
+  font-size: 13px;
+  border-radius: 13px;
+}
+.stageTools .label {
+  flex: 1;
+  color: var(--purple);
+  background: var(--soft);
+}
+.stageTools svg {
+  width: 17px;
+}
+.planPreview {
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.planPreview > strong {
+  display: block;
+  margin: 16px 0 7px;
+}
+.planPreview > div {
+  padding: 8px 12px;
+  background: var(--soft);
+  margin-bottom: 5px;
+  border-radius: 12px;
+}
+.roadParty {
+  position: fixed;
+  top: calc(14px + env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  width: min(94vw, 500px);
+  z-index: 12;
+  display: grid;
+  place-items: center;
+}
+.roadParty span {
+  background: #103f39;
+  color: white;
+  box-shadow: 0 6px 20px #112e4333;
+  padding: 15px 23px;
+  border-radius: 22px;
+  font-weight: 650;
+}
+@keyframes falling {
+  from {
+    opacity: 1;
+    transform: translateY(-12px) rotate(0deg);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(220px) rotate(var(--turn));
+  }
+}
+@keyframes journey {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes connect {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes growTrack {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .roadParty i {
+    background: #ffb938;
+    position: absolute;
+    top: 0;
+    left: var(--x);
+    height: 11px;
+    width: 6px;
+    opacity: 0;
+    animation: falling 1.15s ease-in var(--delay) both;
+  }
+  .roadParty i:nth-child(2n) {
+    background: #33bca4;
+  }
+  .roadParty i:nth-child(3n) {
+    background: #9b7efa;
+  }
+  .roadParty span,
+  .stageInner {
+    animation: enterPanel 0.23s ease-out;
+  }
+  .trackLine {
+    stroke-dasharray: 100;
+    animation: journey 0.8s ease-out;
+  }
+  .finished:not(:last-child):before {
+    animation: connect 0.4s ease-out;
+  }
+  .finished .knot,
+  .stageStep[aria-pressed="true"] i {
+    animation: wink 0.28s ease-out;
+  }
+  .stepProgress i {
+    animation: growTrack 0.36s ease-out;
+  }
+}
+@media (max-width: 360px) {
+  .taskTabs button[aria-pressed] {
+    font-size: 12px;
+    padding: 8px 2px;
+  }
+  .stage {
+    padding-left: 39px;
+  }
+  .stageInner {
+    padding-inline: 12px;
+  }
+  .stageTop {
+    padding: 13px;
+  }
+  .stageTop strong {
+    font-size: 16px;
+  }
+  .roadActions button {
+    font-size: 13px;
+  }
+  .routeBase {
+    font-size: 11px;
+  }
+  .routeHero {
+    padding-inline: 14px;
+  }
+}
+@media (min-width: 650px) {
+  .routeHero .peaks {
+    width: 70%;
+    left: auto;
+    right: 0;
+  }
+  .stageTop {
+    padding: 19px 23px;
+  }
+  .stageInner {
+    padding-inline: 23px;
+  }
+  .routeHero {
+    padding: 26px 26px 8px;
+  }
+}

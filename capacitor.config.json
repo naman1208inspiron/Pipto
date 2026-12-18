@@ -1,0 +1,19 @@
+{
+  "appId": "app.pipto.organizer",
+  "appName": "Pipto",
+  "webDir": "www",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 500,
+      "androidSplashResourceName": "pipto_launch"
+    },
+    "SocialLogin": {
+      "providers": {
+        "google": true,
+        "facebook": false,
+        "apple": false,
+        "twitter": false
+      }
+    }
+  }
+}

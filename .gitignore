@@ -1,0 +1,11 @@
+node_modules/
+.tools/
+www/
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+*.log
+preview*.png
+android/.kotlin/

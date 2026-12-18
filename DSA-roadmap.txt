@@ -1,0 +1,9 @@
+Arrays - 20 Dec
+- Learn array fundamentals
+- Solve 10 easy problems
+- Solve 10 medium problems
+- Solve 5 hard problems
+Two Pointers - 24 Dec
+Sliding Window - 28 Dec
+Binary Search - 3 Jan
+Linked Lists - 10 Jan

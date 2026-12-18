@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pipto</string>
+    <string name="title_activity_main">Pipto</string>
+    <string name="package_name">app.pipto.organizer</string>
+    <string name="custom_url_scheme">app.pipto.organizer</string>
+</resources>
